@@ -1,0 +1,3346 @@
+[
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 1,
+    "fields": {
+      "code": "root.anthro.age",
+      "aliases": [
+        "Main.ModelSetup.SubjectSpecificData.Age",
+        "AGE-ANSUR88"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 2,
+    "fields": {
+      "code": "root.anthro.sex",
+      "aliases": [
+        "Main.ModelSetup.SubjectSpecificData.Gender",
+        "root.anthro.functional.ANSUR.GENDER"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 3,
+    "fields": {
+      "code": "root.anthro.body_mass",
+      "aliases": [
+        "root.anthro.functional.ANSUR.WEIGHT",
+        "Main.HumanModel.Anthropometrics.BodyMass"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 4,
+    "fields": {
+      "code": "root.anthro.height",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.BodyHeight",
+        "root.anthro.functional.ANSUR.STATURE"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 5,
+    "fields": {
+      "code": "root.anthro.BMI",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.BMI"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 6,
+    "fields": {
+      "code": "root.anthro.fat_percent",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.FatPercent"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 7,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.pelvis.PelvisDepth",
+      "aliases": [
+        ""
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 8,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.pelvis.PelvisHeight",
+      "aliases": [
+        ""
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 9,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.pelvis.PelvisWidth",
+      "aliases": [
+        ""
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 10,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.pelvis.LengthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Pelvis.LengthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 11,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.pelvis.DepthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Pelvis.DepthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 12,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.pelvis.WidthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Pelvis.WidthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 13,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.thorax.TrunkDepth",
+      "aliases": [
+        ""
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 14,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.thorax.TrunkHeight",
+      "aliases": [
+        ""
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 15,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.thorax.TrunkWidth",
+      "aliases": [
+        ""
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 16,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.thorax.LengthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Thorax.LengthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 17,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.thorax.DepthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Thorax.DepthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 18,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.thorax.WidthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Thorax.WidthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 19,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.head.HeadDepth",
+      "aliases": [
+        ""
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 20,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.head.HeadHeight",
+      "aliases": [
+        ""
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 21,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.head.HeadWidth",
+      "aliases": [
+        ""
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 22,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.head.LengthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Head.LengthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 23,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.head.DepthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Head.DepthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 24,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.head.WidthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Head.WidthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 25,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.neck.NeckLength",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentDimensions.NeckLength"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 26,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.neck.LengthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Neck.LengthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 27,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.neck.DepthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Neck.DepthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 28,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.neck.WidthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Neck.WidthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 29,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.lumbar.LengthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Lumbar.LengthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 30,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.lumbar.DepthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Lumbar.DepthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 31,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.lumbar.WidthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Lumbar.WidthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 32,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.clavicula.LengthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Clavicula.LengthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 33,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.clavicula.DepthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Clavicula.DepthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 34,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.clavicula.WidthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Clavicula.WidthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 35,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.scapula.LengthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Scapula.LengthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 36,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.scapula.DepthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Scapula.DepthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 37,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.scapula.WidthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Scapula.WidthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 38,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.humerus.UpperArmLength",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentDimensions.Left.UpperArmLength"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 39,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.humerus.LengthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Humerus.LengthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 40,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.humerus.DepthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Humerus.DepthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 41,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.humerus.WidthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Humerus.WidthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 42,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.radius.LengthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Radius.LengthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 43,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.radius.DepthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Radius.DepthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 44,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.radius.WidthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Radius.WidthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 45,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.ulna.LengthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Ulna.LengthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 46,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.ulna.DepthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Ulna.DepthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 47,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.ulna.WidthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Ulna.WidthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 48,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.Hand.HandBreadth",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentDimensions.Left.HandBreadth"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 49,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.Hand.HandLength",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentDimensions.Left.HandLength"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 50,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.Hand.LengthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Hand.LengthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 51,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.Hand.DepthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Hand.DepthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 52,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.Hand.WidthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Hand.WidthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 53,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.Foot.FootHeight",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentDimensions.Left.FootHeight"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 54,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.Foot.FootLength",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentDimensions.Left.FootLength"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 55,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.Foot.FootWidth",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentDimensions.Left.FootWidth"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 56,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.Foot.LengthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Foot.LengthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 57,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.Foot.DepthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Foot.DepthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 58,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.Foot.WidthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Foot.WidthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 59,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.Shank.ShankLength",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentDimensions.Left.ShankLength"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 60,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.Shank.LengthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Shank.LengthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 61,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.Shank.DepthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Shank.DepthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 62,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.Shank.WidthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Shank.WidthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 63,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.Thigh.ThighLength",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentDimensions.Left.ThighLength"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 64,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.Thigh.LengthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Thigh.LengthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 65,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.Thigh.DepthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Thigh.DepthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 66,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.left.Thigh.WidthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Left.Thigh.WidthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 67,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.clavicula.LengthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Clavicula.LengthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 68,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.clavicula.DepthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Clavicula.DepthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 69,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.clavicula.WidthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Clavicula.WidthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 70,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.scapula.LengthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Scapula.LengthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 71,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.scapula.DepthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Scapula.DepthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 72,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.scapula.WidthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Scapula.WidthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 73,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.humerus.UpperArmLength",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentDimensions.Right.UpperArmLength"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 74,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.humerus.LengthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Humerus.LengthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 75,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.humerus.DepthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Humerus.DepthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 76,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.humerus.WidthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Humerus.WidthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 77,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.radius.LengthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Radius.LengthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 78,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.radius.DepthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Radius.DepthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 79,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.radius.WidthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Radius.WidthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 80,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.ulna.LengthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Ulna.LengthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 81,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.ulna.DepthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Ulna.DepthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 82,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.ulna.WidthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Ulna.WidthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 83,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.Hand.HandBreadth",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentDimensions.Right.HandBreadth"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 84,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.Hand.HandLength",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentDimensions.Right.HandLength"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 85,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.Hand.LengthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Hand.LengthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 86,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.Hand.DepthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Hand.DepthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 87,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.Hand.WidthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Hand.WidthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 88,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.Foot.FootHeight",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentDimensions.Right.FootHeight"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 89,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.Foot.FootLength",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentDimensions.Right.FootLength"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 90,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.Foot.FootWidth",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentDimensions.Right.FootWidth"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 91,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.Foot.LengthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Foot.LengthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 92,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.Foot.DepthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Foot.DepthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 93,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.Foot.WidthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Foot.WidthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 94,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.Shank.ShankLength",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentDimensions.Right.ShankLength"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 95,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.Shank.LengthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Shank.LengthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 96,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.Shank.DepthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Shank.DepthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 97,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.Shank.WidthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Shank.WidthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 98,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.Thigh.ThighLength",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentDimensions.Right.ThighLength"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 99,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.Thigh.LengthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Thigh.LengthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 100,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.Thigh.DepthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Thigh.DepthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 101,
+    "fields": {
+      "code": "root.anthro.segment.AMMR4.right.Thigh.WidthScale",
+      "aliases": [
+        "Main.HumanModel.Anthropometrics.SegmentScaleFactors.Right.Thigh.WidthScale"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 102,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.AB-EXT-DEPTH-SIT",
+      "aliases": [
+        "AB-EXT-DEPTH-SIT"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 103,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.ACROMION_HT",
+      "aliases": [
+        "ACROMION_HT"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 104,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.ACR_HT-SIT",
+      "aliases": [
+        "ACR_HT-SIT"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 105,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.ACR-RADL_LNTH",
+      "aliases": [
+        "ACR-RADL_LNTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 106,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.ANKLE_CIRC",
+      "aliases": [
+        "ANKLE_CIRC"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 107,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.AXILLA_HT",
+      "aliases": [
+        "AXILLA_HT"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 108,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.ARM_CIRC-AXILLARY",
+      "aliases": [
+        "ARM_CIRC-AXILLARY"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 109,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.FOOT_CIRC",
+      "aliases": [
+        "FOOT_CIRC"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 110,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.INSTEP_LNTH",
+      "aliases": [
+        "INSTEP_LNTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 111,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.BIACROMIAL_BRTH",
+      "aliases": [
+        "BIACROMIAL_BRTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 112,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.ARMCIRCBCPS_FLEX",
+      "aliases": [
+        "ARMCIRCBCPS_FLEX"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 113,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.BIDELTOID_BRTH",
+      "aliases": [
+        "BIDELTOID_BRTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 114,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.BIMALLEOLAR_BRTH",
+      "aliases": [
+        "BIMALLEOLAR_BRTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 115,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.BISPINOUS_BRTH",
+      "aliases": [
+        "BISPINOUS_BRTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 116,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.BITR_MENTON_ARC",
+      "aliases": [
+        "BITR_MENTON_ARC"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 117,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.BITR-CORONAL_ARC",
+      "aliases": [
+        "BITR-CORONAL_ARC"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 118,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.BITR-CRINION_ARC",
+      "aliases": [
+        "BITR-CRINION_ARC"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 119,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.BITR-MINIMUM_FRNTAL_ARC",
+      "aliases": [
+        "BITR-MINIMUM_FRNTAL_ARC"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 120,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.BITR_SUBMANDIBULAR_ARC",
+      "aliases": [
+        "BITR_SUBMANDIBULAR_ARC"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 121,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.BITR_SUBNASALE_ARC",
+      "aliases": [
+        "BITR_SUBNASALE_ARC"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 122,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.BIZYGOMATIC_BRTH",
+      "aliases": [
+        "BIZYGOMATIC_BRTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 123,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.BUSTPOINT_TO_BUSTPOINT_BRTH",
+      "aliases": [
+        "BUSTPOINT_TO_BUSTPOINT_BRTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 124,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.BUTTOCK_CIRC",
+      "aliases": [
+        "BUTTOCK_CIRC"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 125,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.BUTT_DEPTH",
+      "aliases": [
+        "BUTT_DEPTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 126,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.BUTT_HT",
+      "aliases": [
+        "BUTT_HT"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 127,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.BUTT_KNEE_LNTH",
+      "aliases": [
+        "BUTT_KNEE_LNTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 128,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.BUTT_POPLITEAL_LNTH",
+      "aliases": [
+        "BUTT_POPLITEAL_LNTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 129,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.CALF_CIRC",
+      "aliases": [
+        "CALF_CIRC"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 130,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.CALF_HT",
+      "aliases": [
+        "CALF_HT"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 131,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.CERVIC_HT",
+      "aliases": [
+        "CERVIC_HT"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 132,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.CERVIC_HT_SITTING",
+      "aliases": [
+        "CERVIC_HT_SITTING"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 133,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.CHEST_BRTH",
+      "aliases": [
+        "CHEST_BRTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 134,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.CHEST_CIRC",
+      "aliases": [
+        "CHEST_CIRC"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 135,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.CHEST_CIRC_AT_SCYE",
+      "aliases": [
+        "CHEST_CIRC_AT_SCYE"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 136,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.CHEST_CIRC-BELOW_BUST_",
+      "aliases": [
+        "CHEST_CIRC-BELOW_BUST_"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 137,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.CHEST_DEPTH",
+      "aliases": [
+        "CHEST_DEPTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 138,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.CHEST_HT",
+      "aliases": [
+        "CHEST_HT"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 139,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.CROTCH_HT",
+      "aliases": [
+        "CROTCH_HT"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 140,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.CROTCH_UMBILICUS",
+      "aliases": [
+        "CROTCH_UMBILICUS"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 141,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.CROTCH_NAT_WAIST",
+      "aliases": [
+        "CROTCH_NAT_WAIST"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 142,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.CRTCH_PST_NATURAL",
+      "aliases": [
+        "CRTCH_PST_NATURAL"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 143,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.CRTCH_PST_OMPHALION",
+      "aliases": [
+        "CRTCH_PST_OMPHALION"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 144,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.EAR_BRTH",
+      "aliases": [
+        "EAR_BRTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 145,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.EAR_LNTH",
+      "aliases": [
+        "EAR_LNTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 146,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.EAR_LNTH-ABOVE_TRAGION",
+      "aliases": [
+        "EAR_LNTH-ABOVE_TRAGION"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 147,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.EAR_PROTRUSION",
+      "aliases": [
+        "EAR_PROTRUSION"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 148,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.ELBOW_CIRC-EXTENDED",
+      "aliases": [
+        "ELBOW_CIRC-EXTENDED"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 149,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.ELBOW_REST_HT",
+      "aliases": [
+        "ELBOW_REST_HT"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 150,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.EYE_HT-SITTING",
+      "aliases": [
+        "EYE_HT-SITTING"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 151,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.FOOT_BRTH",
+      "aliases": [
+        "FOOT_BRTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 152,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.FOOT_LNTH",
+      "aliases": [
+        "FOOT_LNTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 153,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.FOREARM_CIRC-FLEXED",
+      "aliases": [
+        "FOREARM_CIRC-FLEXED"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 154,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.FOREARM_TO_FOREARM_BRTH",
+      "aliases": [
+        "FOREARM_TO_FOREARM_BRTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 155,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.FOREARM-HAND_LENTH",
+      "aliases": [
+        "FOREARM-HAND_LENTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 156,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.FUNCTIONAL_LEG_LNTH",
+      "aliases": [
+        "FUNCTIONAL_LEG_LNTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 157,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.GLUTEAL_FURROW_HT",
+      "aliases": [
+        "GLUTEAL_FURROW_HT"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 158,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.HAND_BRTH_AT_METACARPALE",
+      "aliases": [
+        "HAND_BRTH_AT_METACARPALE"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 159,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.HAND_CIRC_AT_METACARPALE",
+      "aliases": [
+        "HAND_CIRC_AT_METACARPALE"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 160,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.HAND_LNTH",
+      "aliases": [
+        "HAND_LNTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 161,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.HEAD_BRTH",
+      "aliases": [
+        "HEAD_BRTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 162,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.HEAD_CIRC",
+      "aliases": [
+        "HEAD_CIRC"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 163,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.HEAD_LNTH",
+      "aliases": [
+        "HEAD_LNTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 164,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.HEEL_ANKLE_CIRC",
+      "aliases": [
+        "HEEL_ANKLE_CIRC"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 165,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.HEEL_BRTH",
+      "aliases": [
+        "HEEL_BRTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 166,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.HIP_BRTH",
+      "aliases": [
+        "HIP_BRTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 167,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.HIP_BRTH_SITTING",
+      "aliases": [
+        "HIP_BRTH_SITTING"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 168,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.ILIOCRISTALE_HT",
+      "aliases": [
+        "ILIOCRISTALE_HT"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 169,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.INTERPUPILLARY_DIST",
+      "aliases": [
+        "INTERPUPILLARY_DIST"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 170,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.INTRSCY_DIST",
+      "aliases": [
+        "INTRSCY_DIST"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 171,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.INTRSCY_MID_DIST",
+      "aliases": [
+        "INTRSCY_MID_DIST"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 172,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.KNEE_CIRC",
+      "aliases": [
+        "KNEE_CIRC"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 173,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.PATELLA-MID_HT",
+      "aliases": [
+        "PATELLA-MID_HT"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 174,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.KNEE_HT_-_SITTING",
+      "aliases": [
+        "KNEE_HT_-_SITTING"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 175,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.LATERAL_FEMORAL_EPICONDYLE_HT",
+      "aliases": [
+        "LATERAL_FEMORAL_EPICONDYLE_HT"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 176,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.LATERAL-MALLEOUS_HT",
+      "aliases": [
+        "LATERAL-MALLEOUS_HT"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 177,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.THIGH_CIRC-DISTAL",
+      "aliases": [
+        "THIGH_CIRC-DISTAL"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 178,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.MENTON_TO_NASAL_ROOT_DEP_LNTH",
+      "aliases": [
+        "MENTON_TO_NASAL_ROOT_DEP_LNTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 179,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.MIDSHOULDER_HT-SITTING",
+      "aliases": [
+        "MIDSHOULDER_HT-SITTING"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 180,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.NECK_TO_BUSTPOINT_LNTH",
+      "aliases": [
+        "NECK_TO_BUSTPOINT_LNTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 181,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.NECK_CIRC-OVER_LARYNX",
+      "aliases": [
+        "NECK_CIRC-OVER_LARYNX"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 182,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.NECK_CIRC-BASE",
+      "aliases": [
+        "NECK_CIRC-BASE"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 183,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.NECK_HT-LATERAL",
+      "aliases": [
+        "NECK_HT-LATERAL"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 184,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.OVRHD_REACH",
+      "aliases": [
+        "OVRHD_REACH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 185,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.OVRHD_EXT_REACH",
+      "aliases": [
+        "OVRHD_EXT_REACH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 186,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.OVRHD_SIT_REACH",
+      "aliases": [
+        "OVRHD_SIT_REACH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 187,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.POPLITEAL_HT-SITTING",
+      "aliases": [
+        "POPLITEAL_HT-SITTING"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 188,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.RADIALE-STYLION_LNTH",
+      "aliases": [
+        "RADIALE-STYLION_LNTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 189,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.SCYE_CIRC_OVER_ACROMION",
+      "aliases": [
+        "SCYE_CIRC_OVER_ACROMION"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 190,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.SCYE_DEPTH",
+      "aliases": [
+        "SCYE_DEPTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 191,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.SHOULDER_CIRC",
+      "aliases": [
+        "SHOULDER_CIRC"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 192,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.SHOULDER_ELBOW_LNTH",
+      "aliases": [
+        "SHOULDER_ELBOW_LNTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 193,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.SHOULDER_LNTH",
+      "aliases": [
+        "SHOULDER_LNTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 194,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.SITTING_HT",
+      "aliases": [
+        "SITTING_HT"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 195,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.SPINE_TO_ELBOW_LNTH_(SL)",
+      "aliases": [
+        "SPINE_TO_ELBOW_LNTH_(SL)"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 196,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.SPINE_TO_SCYE_LNTH_(SL)",
+      "aliases": [
+        "SPINE_TO_SCYE_LNTH_(SL)"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 197,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.SPINE_TO_WRIST_LNTH_(SL)",
+      "aliases": [
+        "SPINE_TO_WRIST_LNTH_(SL)"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 198,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.SLEEVE-OUTSEAM_LNTH",
+      "aliases": [
+        "SLEEVE-OUTSEAM_LNTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 199,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.SPAN",
+      "aliases": [
+        "SPAN"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 200,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.STATURE",
+      "aliases": [
+        "STATURE"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 201,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.STRAP_LNTH",
+      "aliases": [
+        "STRAP_LNTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 202,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.SUPRASTERNALE_HT",
+      "aliases": [
+        "SUPRASTERNALE_HT"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 203,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.TENTH_RIB",
+      "aliases": [
+        "TENTH_RIB"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 204,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.THIGH_CIRC-PROXIMAL",
+      "aliases": [
+        "THIGH_CIRC-PROXIMAL"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 205,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.THIGH_CLEARANCE",
+      "aliases": [
+        "THIGH_CLEARANCE"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 206,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.THUMB_BRTH",
+      "aliases": [
+        "THUMB_BRTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 207,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.THUMB-TIP_REACH",
+      "aliases": [
+        "THUMB-TIP_REACH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 208,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.TROCHANTERION_HT",
+      "aliases": [
+        "TROCHANTERION_HT"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 209,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.VERTICAL_TRUNK_CIRC",
+      "aliases": [
+        "VERTICAL_TRUNK_CIRC"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 210,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.WAIST_NAT_LNTH",
+      "aliases": [
+        "WAIST_NAT_LNTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 211,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.WAIST_OMPH_LNTH",
+      "aliases": [
+        "WAIST_OMPH_LNTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 212,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.WAIST_BRTH_OMPHALION",
+      "aliases": [
+        "WAIST_BRTH_OMPHALION"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 213,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.WAIST_CIRC_NATURAL",
+      "aliases": [
+        "WAIST_CIRC_NATURAL"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 214,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.WAIST_CIRC-OMPHALION",
+      "aliases": [
+        "WAIST_CIRC-OMPHALION"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 215,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.WAIST_DEPTH-OMPHALION",
+      "aliases": [
+        "WAIST_DEPTH-OMPHALION"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 216,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.WST_NAT_FRONT",
+      "aliases": [
+        "WST_NAT_FRONT"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 217,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.WST_OMP_FRONT",
+      "aliases": [
+        "WST_OMP_FRONT"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 218,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.WAIST_HT_NATURAL",
+      "aliases": [
+        "WAIST_HT_NATURAL"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 219,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.WAIST_HT-OMPHALION",
+      "aliases": [
+        "WAIST_HT-OMPHALION"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 220,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.WAIST_HT_SIT_NATURAL",
+      "aliases": [
+        "WAIST_HT_SIT_NATURAL"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 221,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.WAIST_HT-UMBILICUS-SITTING",
+      "aliases": [
+        "WAIST_HT-UMBILICUS-SITTING"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 222,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.WAIST_HIP_LNTH",
+      "aliases": [
+        "WAIST_HIP_LNTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 223,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.WAIST_NATURAL_TO_WAIST_UMBILICUS",
+      "aliases": [
+        "WAIST_NATURAL_TO_WAIST_UMBILICUS"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 224,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.WEIGHT",
+      "aliases": [
+        "WEIGHT"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 225,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.WRIST_TO_CENTER_OF_GRIP_LNTH",
+      "aliases": [
+        "WRIST_TO_CENTER_OF_GRIP_LNTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 226,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.WRIST_CIRC-STYLION",
+      "aliases": [
+        "WRIST_CIRC-STYLION"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 227,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.WRIST_HT",
+      "aliases": [
+        "WRIST_HT"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 228,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.WRIST_HT-SITTING",
+      "aliases": [
+        "WRIST_HT-SITTING"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 229,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.WRIST_TO_INDEX_FINGER_LNTH",
+      "aliases": [
+        "WRIST_TO_INDEX_FINGER_LNTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 230,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.WRIST_TO_THUMBTIP_LNTH",
+      "aliases": [
+        "WRIST_TO_THUMBTIP_LNTH"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 231,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.WRST_LNTH_TO_WALL",
+      "aliases": [
+        "WRST_LNTH_TO_WALL"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 232,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.WRST_EXT_TO_WALL",
+      "aliases": [
+        "WRST_EXT_TO_WALL"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 233,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.sex",
+      "aliases": [
+        "sex"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 234,
+    "fields": {
+      "code": "root.anthro.functional.ANSUR.HANDNESS_WRITING",
+      "aliases": [
+        "HANDNESS_WRITING"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 235,
+    "fields": {
+      "code": "root.motion.cyclic.omega",
+      "aliases": [
+        "omega"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 236,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.speed",
+      "aliases": [
+        "AvVel"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 237,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.CoMx",
+      "aliases": [
+        "CenterOfMass.PosX"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 238,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.CoMy",
+      "aliases": [
+        "CenterOfMass.PosY"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 239,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.CoMz",
+      "aliases": [
+        "CenterOfMass.PosZ"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 240,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.pelvisposx",
+      "aliases": [
+        "Interface.Trunk.PelvisPosX"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 241,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.pelvisposy",
+      "aliases": [
+        "Interface.Trunk.PelvisPosY"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 242,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.pelvisposz",
+      "aliases": [
+        "Interface.Trunk.PelvisPosZ"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 243,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.pelvisrotx",
+      "aliases": [
+        "Interface.Trunk.PelvisRotX"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 244,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.pelvisroty",
+      "aliases": [
+        "Interface.Trunk.PelvisRotY"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 245,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.pelvisrotz",
+      "aliases": [
+        "Interface.Trunk.PelvisRotZ"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 246,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.C1C0",
+      "aliases": [
+        "Trunk.JointsCervicalSpine.C1C0Jnt"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 247,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.C2C1",
+      "aliases": [
+        "Trunk.JointsCervicalSpine.C2C1Jnt"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 248,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.C3C2_0",
+      "aliases": [
+        "Trunk.JointsCervicalSpine.C3C2Jnt_0"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 249,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.C3C2_1",
+      "aliases": [
+        "Trunk.JointsCervicalSpine.C3C2Jnt_1"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 250,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.C3C2_2",
+      "aliases": [
+        "Trunk.JointsCervicalSpine.C3C2Jnt_2"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 251,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.C4C3_0",
+      "aliases": [
+        "Trunk.JointsCervicalSpine.C4C3Jnt_0"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 252,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.C4C3_1",
+      "aliases": [
+        "Trunk.JointsCervicalSpine.C4C3Jnt_1"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 253,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.C4C3_2",
+      "aliases": [
+        "Trunk.JointsCervicalSpine.C4C3Jnt_2"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 254,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.C5C4_0",
+      "aliases": [
+        "Trunk.JointsCervicalSpine.C5C4Jnt_0"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 255,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.C5C4_1",
+      "aliases": [
+        "Trunk.JointsCervicalSpine.C5C4Jnt_1"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 256,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.C5C4_2",
+      "aliases": [
+        "Trunk.JointsCervicalSpine.C5C4Jnt_2"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 257,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.C6C5_0",
+      "aliases": [
+        "Trunk.JointsCervicalSpine.C6C5Jnt_0"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 258,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.C6C5_1",
+      "aliases": [
+        "Trunk.JointsCervicalSpine.C6C5Jnt_1"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 259,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.C6C5_2",
+      "aliases": [
+        "Trunk.JointsCervicalSpine.C6C5Jnt_2"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 260,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.C7C6_0",
+      "aliases": [
+        "Trunk.JointsCervicalSpine.C7C6Jnt_0"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 261,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.C7C6_1",
+      "aliases": [
+        "Trunk.JointsCervicalSpine.C7C6Jnt_1"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 262,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.C7C6_2",
+      "aliases": [
+        "Trunk.JointsCervicalSpine.C7C6Jnt_2"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 263,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.T1C7_0",
+      "aliases": [
+        "Trunk.JointsCervicalSpine.T1C7Jnt_0"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 264,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.T1C7_1",
+      "aliases": [
+        "Trunk.JointsCervicalSpine.T1C7Jnt_1"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 265,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.T1C7_2",
+      "aliases": [
+        "Trunk.JointsCervicalSpine.T1C7Jnt_2"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 266,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.T12L1_0",
+      "aliases": [
+        "Trunk.JointsLumbar.T12L1Jnt_0"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 267,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.T12L1_1",
+      "aliases": [
+        "Trunk.JointsLumbar.T12L1Jnt_1"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 268,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.T12L1_2",
+      "aliases": [
+        "Trunk.JointsLumbar.T12L1Jnt_2"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 269,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.L1L2_0",
+      "aliases": [
+        "Trunk.JointsLumbar.L1L2Jnt_0"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 270,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.L1L2_1",
+      "aliases": [
+        "Trunk.JointsLumbar.L1L2Jnt_1"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 271,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.L1L2_2",
+      "aliases": [
+        "Trunk.JointsLumbar.L1L2Jnt_2"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 272,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.L2L3_0",
+      "aliases": [
+        "Trunk.JointsLumbar.L2L3Jnt_0"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 273,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.L2L3_1",
+      "aliases": [
+        "Trunk.JointsLumbar.L2L3Jnt_1"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 274,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.L2L3_2",
+      "aliases": [
+        "Trunk.JointsLumbar.L2L3Jnt_2"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 275,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.L3L4_0",
+      "aliases": [
+        "Trunk.JointsLumbar.L3L4Jnt_0"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 276,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.L3L4_1",
+      "aliases": [
+        "Trunk.JointsLumbar.L3L4Jnt_1"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 277,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.L3L4_2",
+      "aliases": [
+        "Trunk.JointsLumbar.L3L4Jnt_2"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 278,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.L4L5_0",
+      "aliases": [
+        "Trunk.JointsLumbar.L4L5Jnt_0"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 279,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.L4L5_1",
+      "aliases": [
+        "Trunk.JointsLumbar.L4L5Jnt_1"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 280,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.L4L5_2",
+      "aliases": [
+        "Trunk.JointsLumbar.L4L5Jnt_2"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 281,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.L5S1_0",
+      "aliases": [
+        "Trunk.JointsLumbar.L5SacrumJnt_0"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 282,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.L5S1_1",
+      "aliases": [
+        "Trunk.JointsLumbar.L5SacrumJnt_1"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 283,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.L5S1_2",
+      "aliases": [
+        "Trunk.JointsLumbar.L5SacrumJnt_2"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 284,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.S1pelvis_0",
+      "aliases": [
+        "Trunk.JointsLumbar.SacrumPelvisJnt_0"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 285,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.S1pelvis_1",
+      "aliases": [
+        "Trunk.JointsLumbar.SacrumPelvisJnt_1"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 286,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.S1pelvis_2",
+      "aliases": [
+        "Trunk.JointsLumbar.SacrumPelvisJnt_2"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 287,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.right.ankleplantarflexion",
+      "aliases": [
+        "Interface.Right.AnklePlantarFlexion"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 288,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.right.subtalareversion",
+      "aliases": [
+        "Interface.Right.SubTalarEversion"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 289,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.right.kneeflexion",
+      "aliases": [
+        "Interface.Right.KneeFlexion"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 290,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.right.hipflexion",
+      "aliases": [
+        "Interface.Right.HipFlexion"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 291,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.right.hipabduction",
+      "aliases": [
+        "Interface.Right.HipAbduction"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 292,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.right.hipexternalrotation",
+      "aliases": [
+        "Interface.Right.HipExternalRotation"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 293,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.right.thoraxclavicula_0",
+      "aliases": [
+        "Interface.Right.RotVectorMeasures.ThoraxClavicula_0"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 294,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.right.thoraxclavicula_1",
+      "aliases": [
+        "Interface.Right.RotVectorMeasures.ThoraxClavicula_1"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 295,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.right.thoraxclavicula_2",
+      "aliases": [
+        "Interface.Right.RotVectorMeasures.ThoraxClavicula_2"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 296,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.right.claviculascapula_0",
+      "aliases": [
+        "Interface.Right.RotVectorMeasures.ClaviculaScapula_0"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 297,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.right.claviculascapula_1",
+      "aliases": [
+        "Interface.Right.RotVectorMeasures.ClaviculaScapula_1"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 298,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.right.claviculascapula_2",
+      "aliases": [
+        "Interface.Right.RotVectorMeasures.ClaviculaScapula_2"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 299,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.right.scapulahumerus_0",
+      "aliases": [
+        "Interface.Right.RotVectorMeasures.ScapulaHumerus_0"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 300,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.right.scapulahumerus_1",
+      "aliases": [
+        "Interface.Right.RotVectorMeasures.ScapulaHumerus_1"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 301,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.right.scapulahumerus_2",
+      "aliases": [
+        "Interface.Right.RotVectorMeasures.ScapulaHumerus_2"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 302,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.right.humerusulna",
+      "aliases": [
+        "Interface.Right.RotVectorMeasures.HumerusUlna"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 303,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.right.radiuswrist",
+      "aliases": [
+        "Interface.Right.RotVectorMeasures.RadiusWrist"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 304,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.right.ulnaradius",
+      "aliases": [
+        "Interface.Right.RotVectorMeasures.UlnaRadius"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 305,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.right.wristhand",
+      "aliases": [
+        "Interface.Right.RotVectorMeasures.WristHand"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 306,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.left.ankleplantarflexion",
+      "aliases": [
+        "Interface.Left.AnklePlantarFlexion"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 307,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.left.subtalareversion",
+      "aliases": [
+        "Interface.Left.SubTalarEversion"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 308,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.left.kneeflexion",
+      "aliases": [
+        "Interface.Left.KneeFlexion"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 309,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.left.hipflexion",
+      "aliases": [
+        "Interface.Left.HipFlexion"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 310,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.left.hipabduction",
+      "aliases": [
+        "Interface.Left.HipAbduction"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 311,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.left.hipexternalrotation",
+      "aliases": [
+        "Interface.Left.HipExternalRotation"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 312,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.left.thoraxclavicula_0",
+      "aliases": [
+        "Interface.Left.RotVectorMeasures.ThoraxClavicula_0"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 313,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.left.thoraxclavicula_1",
+      "aliases": [
+        "Interface.Left.RotVectorMeasures.ThoraxClavicula_1"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 314,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.left.thoraxclavicula_2",
+      "aliases": [
+        "Interface.Left.RotVectorMeasures.ThoraxClavicula_2"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 315,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.left.claviculascapula_0",
+      "aliases": [
+        "Interface.Left.RotVectorMeasures.ClaviculaScapula_0"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 316,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.left.claviculascapula_1",
+      "aliases": [
+        "Interface.Left.RotVectorMeasures.ClaviculaScapula_1"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 317,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.left.claviculascapula_2",
+      "aliases": [
+        "Interface.Left.RotVectorMeasures.ClaviculaScapula_2"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 318,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.left.scapulahumerus_0",
+      "aliases": [
+        "Interface.Left.RotVectorMeasures.ScapulaHumerus_0"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 319,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.left.scapulahumerus_1",
+      "aliases": [
+        "Interface.Left.RotVectorMeasures.ScapulaHumerus_1"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 320,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.left.scapulahumerus_2",
+      "aliases": [
+        "Interface.Left.RotVectorMeasures.ScapulaHumerus_2"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 321,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.left.humerusulna",
+      "aliases": [
+        "Interface.Left.RotVectorMeasures.HumerusUlna"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 322,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.left.radiuswrist",
+      "aliases": [
+        "Interface.Left.RotVectorMeasures.RadiusWrist"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 323,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.left.ulnaradius",
+      "aliases": [
+        "Interface.Left.RotVectorMeasures.UlnaRadius"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 324,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.left.wristhand",
+      "aliases": [
+        "Interface.Left.RotVectorMeasures.WristHand"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 325,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.gait.steplength",
+      "aliases": [
+        ""
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 326,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.gait.bounce",
+      "aliases": [
+        "bounce"
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 327,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.gait.dutyfactor",
+      "aliases": [
+        ""
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 328,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.gait.runskill",
+      "aliases": [
+        ""
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 329,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.cycle.power",
+      "aliases": [
+        ""
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 330,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.cycle.saddleheight",
+      "aliases": [
+        ""
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 331,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.cycle.saddlehorz",
+      "aliases": [
+        ""
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 332,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.cycle.pedalarmlength",
+      "aliases": [
+        ""
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 333,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.cycle.handlehorz",
+      "aliases": [
+        ""
+      ]
+    }
+  },
+  {
+    "model": "soldiers.taxonomy",
+    "pk": 334,
+    "fields": {
+      "code": "root.motion.cyclic.ambulation.cycle.handlewidth",
+      "aliases": [
+        ""
+      ]
+    }
+  }
+]

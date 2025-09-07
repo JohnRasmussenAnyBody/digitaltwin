@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Military Digital Twin{% endblock %}</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-900 text-white font-sans">
+
+    {% load i18n %}  <!-- Load the i18n translation tags -->
+
+    <!-- Header -->
+    <header class="bg-green-700 py-4 shadow-md">
+        <div class="container mx-auto flex justify-between items-center px-4">
+            <h1 class="text-3xl font-bold">{% trans "Military Digital Twin" %}</h1>
+            <div class="flex items-center space-x-6">
+                <!-- Top Menu -->
+                <nav>
+                    <ul class="flex space-x-4">
+                        <li><a href="/" class="hover:bg-green-800 px-4 py-2 rounded">{% trans "Home" %}</a></li>
+                        <li><a href="/about" class="hover:bg-green-800 px-4 py-2 rounded">{% trans "About" %}</a></li>
+                        <li><a href="/contact" class="hover:bg-green-800 px-4 py-2 rounded">{% trans "Contact" %}</a></li>
+                    </ul>
+                </nav>
+                <!-- Language Switcher -->
+                <form action="{% url 'set_language' %}" method="post" class="ml-4">
+                    {% csrf_token %}
+                    <select name="language" onchange="this.form.submit()" class="bg-gray-800 text-white py-2 px-4 rounded">
+                        <option value="en" {% if LANGUAGE_CODE == 'en' %}selected{% endif %}>English</option>
+                        <option value="da" {% if LANGUAGE_CODE == 'da' %}selected{% endif %}>Danish</option>
+                        <!-- Add more languages here -->
+                    </select>
+                </form>
+                <!-- Settings Button -->
+                <button class="bg-gray-800 hover:bg-gray-700 text-white px-4 py-2 rounded-full">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="h-5 w-5">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 1v2m0 18v2m8-10h2m-18 0h2m12.728 4.728l1.414 1.414m-18.364 0l1.414-1.414m12.728-6.364l1.414-1.414m-18.364 0l1.414 1.414m7.071 7.071a4 4 0 11-5.657-5.657 4 4 0 015.657 5.657z"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto mt-8 px-4">
+        {% block content %}
+        <!-- Dynamic content goes here -->
+        {% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-center py-4 mt-8">
+        <p>&copy; 2025 Military Digital Twin | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

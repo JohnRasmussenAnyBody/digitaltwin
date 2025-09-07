@@ -1,0 +1,49 @@
+# Django
+*.log
+*.pot
+*.pyc
+__pycache__/
+db.sqlite3
+*.sqlite3
+media/
+staticfiles/
+.env
+.env.*
+*.pkl
+*.npz
+*.xlsx
+*.rtf
+*.pcl
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+*.sublime-workspace
+*.sublime-project
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+*.py[cod]
+*$py.class
+
+# VS Code
+.vscode/
+
+# Test and coverage
+htmlcov/
+.coverage
+.tox/
+.nox/
+.pytest_cache/
+coverage.xml
+
+# Migrations (optional, keep if you want to version them)
+# soldiers/migrations/
+# newapps/migrations/
