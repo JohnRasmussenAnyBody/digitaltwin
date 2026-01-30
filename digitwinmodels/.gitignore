@@ -47,3 +47,6 @@ coverage.xml
 # Migrations (optional, keep if you want to version them)
 # soldiers/migrations/
 # newapps/migrations/
+
+*.svg
+*.png
